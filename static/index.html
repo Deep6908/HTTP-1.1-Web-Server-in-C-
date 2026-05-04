@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>http_server — Welcome</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background: #0d1117;
+            color: #e6edf3;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+        .card {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 12px;
+            padding: 3rem 4rem;
+            text-align: center;
+            max-width: 480px;
+        }
+        h1 { font-size: 2rem; margin-bottom: 0.5rem; color: #58a6ff; }
+        p  { color: #8b949e; margin-bottom: 1.5rem; }
+        .badge {
+            display: inline-block;
+            background: #238636;
+            color: #fff;
+            border-radius: 6px;
+            padding: 0.25rem 0.75rem;
+            font-size: 0.85rem;
+        }
+        code {
+            background: #21262d;
+            border-radius: 4px;
+            padding: 0.1rem 0.4rem;
+            font-family: 'Cascadia Code', 'Fira Code', monospace;
+        }
+        .links { margin-top: 2rem; }
+        .links a {
+            color: #58a6ff;
+            text-decoration: none;
+            margin: 0 0.5rem;
+        }
+        .links a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>🚀 http_server</h1>
+        <p>A production-quality HTTP/1.1 server built from raw POSIX sockets in C++17.</p>
+        <span class="badge">200 OK</span>
+        <br><br>
+        <p>Server is running. Static files are served from <code>./static</code>.</p>
+        <div class="links">
+            <a href="/about.html">About</a>
+            <a href="/style.css">CSS</a>
+        </div>
+    </div>
+</body>
+</html>

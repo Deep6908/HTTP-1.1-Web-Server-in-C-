@@ -1,0 +1,20 @@
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: #0d1117;
+    color: #e6edf3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+.card {
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 12px;
+    padding: 3rem 4rem;
+    text-align: center;
+    max-width: 540px;
+}
+h1 { color: #58a6ff; margin-bottom: 1rem; }
+a  { color: #58a6ff; }

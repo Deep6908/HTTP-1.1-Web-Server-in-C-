@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About — http_server</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="card">
+        <h1>About this server</h1>
+        <p>Built in C++17 using raw POSIX sockets, epoll, and a fixed-size thread pool.</p>
+        <ul style="text-align:left; margin-top:1rem; color:#8b949e">
+            <li>Edge-triggered epoll event loop</li>
+            <li>LRU in-memory response cache with inotify invalidation</li>
+            <li>HTTP/1.1: keep-alive, chunked encoding, Range requests</li>
+            <li>ETag / If-None-Match / 304 Not Modified support</li>
+            <li>Virtual host routing via Host header</li>
+        </ul>
+    </div>
+</body>
+</html>
