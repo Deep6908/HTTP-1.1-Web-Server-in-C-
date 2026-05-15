@@ -1,0 +1,19 @@
+# Build directories
+build/
+build-san/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+
+# IDE / OS files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# Temporary / Log files
+*.log
